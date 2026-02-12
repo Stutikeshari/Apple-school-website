@@ -1,0 +1,158 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script> 
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Apple Global School</title>  
+</head>
+
+<body class="font-sans">
+    <!-- HEADER -->
+    <header class="w-full bg-white shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <img src="./assets/images/logo.png" class="h-10" alt="Logo">
+                    <span class="font-bold text-lg text-blue-900">APPLE GLOBAL SCHOOL</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
+
+  <!-- Home -->
+  <a href="#" class="text-orange-500">🏠</a>
+
+  <!-- About Us -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      About Us ▾
+    </button>
+    <div
+      class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+             opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">Our Story</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Our Mission</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Our Vision</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Our Trustees</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Senior Leadership Team</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Our Team</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">CBSE Disclosure</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Green School</a>
+    </div>
+  </div>
+
+  <!-- Academics -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      Academics ▾
+    </button>
+    <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">Pre Primary</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Primary School</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Middle School</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Senior School</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">CBSE Curriculum</a>
+    </div>
+  </div>
+
+  <!-- Beyond Academics -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      Beyond Academics ▾
+    </button>
+    <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">Sports</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Arts & Culture</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Clubs</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Student Council</a>
+    </div>
+  </div>
+
+  <!-- Admissions -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      Admissions ▾
+    </button>
+    <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">Admission Process</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Fee Structure</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Apply Online</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">FAQs</a>
+    </div>
+  </div>
+
+  <!-- Facilities -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      Facilities ▾
+    </button>
+    <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">Library</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Laboratories</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Transport</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Smart Classes</a>
+    </div>
+  </div>
+
+  <!-- Happenings -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      Happenings ▾
+    </button>
+    <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">News</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Events</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Gallery</a>
+    </div>
+  </div>
+
+  <!-- Contact Us -->
+  <div class="relative group">
+    <button class="flex items-center gap-1 hover:text-orange-500">
+      Contact Us ▾
+    </button>
+    <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+      <a class="block px-4 py-2 hover:bg-orange-500">Contact Details</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Enquiry Form</a>
+      <a class="block px-4 py-2 hover:bg-orange-500">Location Map</a>
+    </div>
+  </div>
+
+</nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="lg:hidden text-2xl">
+                    ☰
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t">
+            <a class="block px-4 py-3" href="#">About Us</a>
+            <a class="block px-4 py-3" href="#">Academics</a>
+            <a class="block px-4 py-3" href="#">Admissions</a>
+            <a class="block px-4 py-3" href="#">Contact</a>
+        </div>
+    </header>
+
+    <!-- ================= HERO PLACEHOLDER ================= -->
+    <section class="h-[60vh] flex items-center justify-center bg-blue-900 text-white text-4xl font-bold">
+        ACCREDITED TO EXCELLENCE
+    </section>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
