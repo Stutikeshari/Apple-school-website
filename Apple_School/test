@@ -1,0 +1,521 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css" />
+  <title>Apple Global School</title>
+</head>
+
+<body class="font-sans overflow-x-hidden">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 left-0 right-0 w-full bg-white shadow-md z-50">
+        <div class="w-full px-4 lg:px-8">
+            <div class="max-w-7xl mx-auto flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <img src="images/logo.png" class="h-14 w-10" alt="Logo">
+                    <span class="font-bold text-lg text-blue-900 leading-tight">
+                        APPLE <br />
+                        GLOBAL SCHOOL
+                    </span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center space-x-4 text-sm font-medium">
+
+
+                    <!-- Home -->
+                    <a href="index.html">
+                        <img src="images/home.png" alt="Home" class="w-6 h-6 hover:scale-110 transition duration-200" />
+                    </a>
+
+                    <!-- About Us -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+                            About Us ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+             opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">Our Story</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Our Mission</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Our Vision</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Our Trustees</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Senior Leadership Team</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Our Team</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">CBSE Disclosure</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Green School</a>
+                        </div>
+                    </div>
+
+                    <!-- Academics -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+                            Academics ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">Pre Primary</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Primary School</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Middle School</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Senior School</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">CBSE Curriculum</a>
+                        </div>
+                    </div>
+
+                    <!-- Beyond Academics -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+
+                            Beyond Academics ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">Sports</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Arts & Culture</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Clubs</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Student Council</a>
+                        </div>
+                    </div>
+
+                    <!-- Admissions -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+
+                            Admissions ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">Admission Process</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Fee Structure</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Apply Online</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">FAQs</a>
+                        </div>
+                    </div>
+
+                    <!-- Facilities -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+                            Facilities ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">Library</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Laboratories</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Transport</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Smart Classes</a>
+                        </div>
+                    </div>
+
+                    <!-- Happenings -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+                            Happenings ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">News</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Events</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Gallery</a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Us -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1 text-[1rem] font-semibold tracking-[0.64px] text-[#132b60] hover:text-orange-500 transition-all duration-300">
+
+                            Contact Us ▾
+                        </button>
+                        <div class="absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
+                opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a class="block px-4 py-2 hover:bg-orange-500">Contact Details</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Enquiry Form</a>
+                            <a class="block px-4 py-2 hover:bg-orange-500">Location Map</a>
+                        </div>
+                    </div>
+
+                </nav>
+                <!-- Mobile Button -->
+                <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 bg-blue-900 text-white 
+               flex items-center justify-center 
+               rounded-md shadow-md hover:bg-blue-800 
+               transition duration-300">
+                    ☰
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Mobile Slide Menu -->
+    <div id="mobile-menu" class="fixed top-0 right-0 h-screen w-80 bg-[#1f3c88] text-white 
+transform translate-x-full transition-transform duration-300 
+lg:hidden z-50 shadow-2xl">
+
+
+        <!-- Header -->
+        <div class="flex items-center justify-between px-6 py-5 border-b border-blue-700">
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" class="h-14 w-10" alt="Logo">
+                <span class="font-bold text-sm leading-tight">
+                    APPLE <br> GLOBAL SCHOOL
+                </span>
+            </div>
+            <button onclick="closeMenu()" class="text-2xl">✕</button>
+        </div>
+
+        <!-- Menu Content -->
+        <div class="overflow-y-auto h-[calc(100vh-88px)]">
+
+            <!--Home-->
+            <div class="border-b border-blue-700 cursor-pointer">
+
+                <a href="index.html" class="w-full flex justify-between items-center px-6 py-4 font-medium">
+                    Home
+                </a>
+
+            </div>
+
+            <!-- About Us -->
+            <div class="border-b border-blue-700 cursor-pointer">
+                <button type="button"
+                    class="accordion-btn bg-#11296b w-full flex justify-between items-center px-6 py-4 font-medium">
+                    About Us
+                    <span class="arrow transition-transform duration-300">▾</span>
+                </button>
+
+                <div class="submenu overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-[#16306e]">
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Our
+                        Story</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Our
+                        Mission</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Our
+                        Vision</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Our
+                        Trustees</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Senior
+                        Leadership
+                        Team</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Our Team</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">CBSE
+                        Disclosure</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Green
+                        School</a>
+                </div>
+            </div>
+
+            <!-- Academics -->
+            <div class="border-b border-blue-700 cursor-pointer">
+                <button type="button"
+                    class="accordion-btn w-full flex justify-between items-center px-6 py-4 font-medium">
+                    Academics
+                    <span class="arrow transition-transform duration-300">▾</span>
+                </button>
+
+                <div class="submenu overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-[#16306e]">
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Pre
+                        Primary</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Primary</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Middle
+                        School</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Senior
+                        Secondary</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Green
+                        School</a>
+                </div>
+            </div>
+
+            <!--Beyond  Academics -->
+            <div class="border-b border-blue-700 cursor-pointer">
+                <button type="button"
+                    class="accordion-btn w-full flex justify-between items-center px-6 py-4 font-medium">
+                    Beyond Academics
+                    <span class="arrow transition-transform duration-300">▾</span>
+                </button>
+
+                <div class="submenu overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-[#16306e]">
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Student
+                        Corner</a>
+                    <a
+                        class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Co-curricular</a>
+                    <a
+                        class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Extra-curricular</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Arts &
+                        Sports</a>
+                </div>
+            </div>
+
+            <!--Admissions-->
+            <div class="border-b border-blue-700 cursor-pointer">
+                <button type="button"
+                    class="accordion-btn w-full flex justify-between items-center px-6 py-4 font-medium">
+                    Admissions
+                    <span class="arrow transition-transform duration-300">▾</span>
+                </button>
+
+                <div class="submenu overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-[#16306e]">
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Brochure</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Admission
+                        Now</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Enquiry
+                        Now</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Arts &
+                        Sports</a>
+                </div>
+            </div>
+
+            <!--Facilities -->
+            <div class="border-b border-blue-700 cursor-pointer">
+                <button type="button"
+                    class="accordion-btn w-full flex justify-between items-center px-6 py-4 font-medium">
+                    Facilities
+                    <span class="arrow transition-transform duration-300">▾</span>
+                </button>
+
+                <div class="submenu overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-[#16306e]">
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Canteen</a>
+                    <a
+                        class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Transport</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Library</a>
+                    <a class="block px-10 py-3 border-t border-blue-800 hover:bg-orange-500 cursor-pointer">Arts &
+                        Sports</a>
+                </div>
+            </div>
+            <!-- Simple Links -->
+            <a class="block px-6 py-4 border-b border-blue-700 hover:bg-orange-500">Happenings</a>
+            <a class="block px-6 py-4 border-b border-blue-700 hover:bg-orange-500">Contact Us</a>
+
+        </div>
+    </div>
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 backdrop-blur-sm hidden z-40" onclick="closeMenu()">
+    </div>
+
+  <!-- ================= HERO PLACEHOLDER ================= -->
+  <section
+    class="h-[60vh] w-full flex items-center justify-center bg-blue-900 text-white text-4xl font-bold overflow-x-hidden">
+    ACCREDITED TO EXCELLENCE
+  </section>
+
+  <!-- About Us Section -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Content -->
+      <div data-aos="fade-right">
+        <h4 class="text-orange-500 font-semibold text-xl mb-2">
+          About Us
+        </h4>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          Apple Global School
+        </h2>
+
+        <p class="text-gray-600  text-justify leading-relaxed mb-6">
+          Founded in 1999, Apple Global School has grown from a much-loved
+          preschool into a leading K–12 institution with over 1,400 students.
+          With a global outlook anchored in strong cultural roots, AGS
+          celebrates every learner as unique—respecting their individuality,
+          nurturing their potential, and preparing them to thrive in a dynamic
+          world. Our school culture is built on innovation, care, and
+          resilience, empowering students to grow into confident and
+          compassionate global citizens.
+        </p>
+
+        <!-- Buttons -->
+        <div class="flex gap-4">
+          <button
+            class="px-6 py-3 border border-orange-500 text-orange-500 rounded-full font-medium hover:bg-orange-500 hover:text-white transition">
+            Know More →
+          </button>
+
+          <button onclick="openVirtualTour()"
+            class="px-6 py-3 bg-blue-900 text-white rounded-full font-medium hover:bg-orange-500 transition">
+            Virtual Tour →
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="relative" data-aos="fade-left">
+        <img src="images/about-school.png" alt="Apple Global School Campus"
+          class="rounded-2xl shadow-lg w-full object-cover" />
+      </div>
+
+    </div>
+  </section>
+  
+<!-- Vision Mission Carousel -->
+<section class="py-16 bg-white">
+  <div class="relative w-full overflow-hidden max-w-6xl mx-auto">
+
+    <div id="carouselTrack"
+      class="flex transition-transform duration-700 ease-in-out">
+
+      <!-- Slide 1 -->
+      <div class="min-w-full">
+        <div class="flex items-center gap-6 bg-[#FFF4CC] rounded-2xl p-8">
+          <div class="bg-[#FFE38A] p-6 rounded-xl font-semibold text-lg">
+            Our <span class="block text-3xl font-bold text-blue-900">Vision</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold mb-2 text-blue-900">
+              Shaping Future-Ready Global Citizens
+            </h3>
+            <p class="text-gray-600 text-justify">
+              Apple Global School envisions a dynamic, inclusive, and inspirational learning community where every student is empowered to discover their unique potential. We strive to create a nurturing environment that encourages curiosity, creativity, and critical thinking, enabling learners to grow into confident and compassionate individuals. Our vision is to blend academic excellence with character development, fostering global awareness, ethical values, and lifelong learning skills.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="min-w-full">
+        <div class="flex items-center gap-6 bg-[#E6FFF4] rounded-2xl p-8">
+          <div class="bg-[#B9F5DE] p-6 rounded-xl font-semibold text-lg">
+            Our <span class="block text-3xl font-bold text-blue-900">Mission</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold mb-2 text-blue-900">
+              Empowering Learners to Shape Their Future
+            </h3>
+            <p class="text-gray-600 text-justify">
+              We empower learners with transformative experiences in a caring and
+              collaborative environment.We strive to create a nurturing environment that encourages curiosity, creativity, and critical thinking, enabling learners to grow into confident and compassionate individuals. Our vision is to blend academic excellence with character development, fostering global awareness, ethical values, and lifelong learning skills.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Academics Section -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 ">
+
+      <!-- Heading -->
+      <div class="text-center mb-12">
+        <h2 class="text-blue-900 text-4xl font-semibold">Academics</h2>
+        <p class="text-orange-500 mt-2 text-lg font-medium">
+          Curriculum at Apple Global School
+        </p>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-lg group">
+          <img src="images/primary.jpeg" class="h-64 w-full object-cover group-hover:scale-105 transition duration-300">
+
+          <div class="p-5 relative">
+            <h3 class="font-semibold text-lg">Pre-Primary</h3>
+            <p class="text-sm text-gray-500">Nursery – Senior KG</p>
+
+            <div class="absolute bottom-5 right-5 bg-blue-900 text-white
+         hover:bg-orange-500 
+         h-10 w-10 
+         rounded-full 
+         flex items-center justify-center">
+
+              <img src="images/right-arrow.png" alt="Arrow" class="w-4 h-4 object-contain" />
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-lg group">
+          <img src="images/study.jpeg" class="h-64 w-full object-cover group-hover:scale-105 transition duration-300">
+
+          <div class="p-5 relative">
+            <h3 class="font-semibold text-lg">Primary</h3>
+            <p class="text-sm text-gray-500">Grade I – V</p>
+
+            <div class="absolute bottom-5 right-5 bg-blue-900 text-white
+         hover:bg-orange-500 
+         h-10 w-10 
+         rounded-full 
+         flex items-center justify-center">
+
+              <img src="images/right-arrow.png" alt="Arrow" class="w-4 h-4 object-contain" />
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-lg group">
+          <img src="images/middle.png" class="h-64 w-full object-cover group-hover:scale-105 transition duration-300">
+
+          <div class="p-5 relative">
+            <h3 class="font-semibold text-lg">Middle</h3>
+            <p class="text-sm text-gray-500">Grade VI – X</p>
+
+            <div class="absolute bottom-5 right-5 bg-blue-900 text-white
+         hover:bg-orange-500 
+         h-10 w-10 
+         rounded-full 
+         flex items-center justify-center">
+
+              <img src="images/right-arrow.png" alt="Arrow" class="w-4 h-4 object-contain" />
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-lg group">
+          <img src="images/secondary.jpeg"
+            class="h-64 w-full object-cover group-hover:scale-105 transition duration-300">
+
+          <div class="p-5 relative">
+            <h3 class="font-semibold text-lg">Secondary</h3>
+            <p class="text-sm text-gray-500">Grade XI – XII</p>
+
+            <div class="absolute bottom-5 right-5 bg-blue-900 text-white
+         hover:bg-orange-500 
+         h-10 w-10 
+         rounded-full 
+         flex items-center justify-center">
+
+              <img src="images/right-arrow.png" alt="Arrow" class="w-4 h-4 object-contain" />
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- javascript -->
+  <script src="main.js"></script>
+</body>
+
+</html>
