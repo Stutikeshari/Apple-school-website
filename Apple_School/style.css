@@ -1,22 +1,4 @@
-/* @tailwind base;
-@tailwind components;
-@tailwind utilities;
 
-@layer components {
-
-  .nav-link {
-    @apply flex items-center gap-1 hover:text-orange-500 cursor-pointer;
-  }
-
-  .dropdown-menu {
-    @apply absolute left-0 top-full mt-3 w-56 bg-blue-900 text-white rounded shadow-lg
-           opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all;
-  }
-
-  .dropdown-item {
-    @apply block px-4 py-2 hover:bg-orange-500;
-  }
-} */
 *{
   margin: 0;
   padding: 0;
